@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti, Mi querida Nicol ❤️</title>
+  <link rel="stylesheet" href="colores.css">
+</head>
+<body>
+  <div id="hearts"></div>
+
+  <div class="container">
+    <div class="envelope" id="envelope" onclick="abrirSobre()">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body">Para ti 💕</div>
+      <div class="envelope-seal">❤️</div>
+    </div>
+
+    <p class="instruction" id="instruction">Toca el sobre para abrirlo 💌</p>
+
+    <div class="letter" id="letter">
+      <h1>Mi querida Nicol</h1>
+      <div class="letter-content" id="letterText"></div>
+      <div class="signature">De todo mi corazón,<br>Stalin ❤️</div>
+
+      <div class="actions" id="actions">
+        <button class="btn" onclick="mostrarSecreto(1)">💌 Mensaje secreto 1</button>
+        <button class="btn secondary" onclick="mostrarSecreto(2)">🌸 Mensaje secreto 2</button>
+        <button class="btn" onclick="mostrarSecreto(3)">✨ Mensaje final</button>
+      </div>
+
+      <div class="secret" id="secret1">
+        Cada vez que sonríes, el mundo se vuelve un poco más hermoso y yo un poco más tuyo.
+      </div>
+      <div class="secret" id="secret2">
+       Que si nesecito razones para quererte,pues no necesito razones para quererte simplemente lo hago con todo el corazón,todos los días.
+      </div>
+      <div class="secret" id="secret3">
+        Yo siempre te elijire hoy, mañana y siempre. 💖
+      </div>
+
+      <div class="final-heart" id="finalHeart">💖</div>
+    </div>
+  </div>
+
+  <script src="instruccione.js"></script>
+</body>
+</html>
